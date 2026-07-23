@@ -594,103 +594,115 @@ h1{
     RESPONSIVE
 ==================================================*/
 
-@media(max-width:768px){
+@media (max-width:768px){
 
-    h1{
-
-        font-size:58px;
-
+    .card{
+        width:95%;
+        max-height:95vh;
+        border-radius:18px;
     }
 
-    #envelope{
-
-        width:300px;
-
-    }
-
-    #home p{
-
-        font-size:22px;
-
-    }
-
-    
-
-    .form{
-
-        padding:30px 25px 35px;
-
-    }
-
-    .form h2{
-
-        font-size:32px;
-
-    }
-
-    .form label{
-
-        font-size:21px;
-
-    }
-
-    #confirm{
-
-        font-size:20px;
-
-    }
     .invitation-paper{
-
-        padding:60px 35px;
-
-        min-height:620px;
-
+        width:92%;
+        margin:25px auto;
+        padding:85px 30px 45px;
+        background-size:100% 100%;
     }
 
     .invitation-paper h2{
-
         font-size:52px;
-
+        margin-bottom:30px;
     }
 
     .intro{
+        font-size:18px;
+        line-height:1.6;
+        max-width:100%;
+        margin-bottom:35px;
+    }
 
-        font-size:22px;
-
+    .details{
+        margin:30px 0;
     }
 
     .details p{
-
-        font-size:23px;
-
+        font-size:18px;
+        margin:12px 0;
     }
 
     .closing{
-
-        font-size:20px;
-
+        font-size:18px;
+        line-height:1.5;
     }
 
+    .form{
+        padding:10px 25px 35px;
+    }
+
+    .form h2{
+        font-size:34px;
+        margin-bottom:25px;
+    }
+
+    #name{
+        font-size:20px;
+    }
+
+    .form label{
+        font-size:18px;
+    }
+
+    #confirm{
+        font-size:20px;
+        padding:18px;
+    }
+
+    #close{
+        width:60px;
+        height:60px;
+        font-size:36px;
+    }
 }
 
-@media(max-width:480px){
+@media (max-width:480px){
 
     h1{
+        font-size:42px;
+    }
 
-        font-size:46px;
-
+    #home p{
+        font-size:18px;
     }
 
     #envelope{
-
-        width:240px;
-
+        width:220px;
     }
 
     #seal{
-
-        width:55px;
-
+        width:52px;
     }
 
+    .invitation-paper{
+        padding:75px 22px 35px;
+    }
+
+    .invitation-paper h2{
+        font-size:42px;
+    }
+
+    .intro{
+        font-size:17px;
+    }
+
+    .details p{
+        font-size:17px;
+    }
+
+    .closing{
+        font-size:17px;
+    }
+
+    .form h2{
+        font-size:30px;
+    }
 }
