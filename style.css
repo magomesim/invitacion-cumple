@@ -1,0 +1,696 @@
+/*==================================================
+    RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:"Cormorant Garamond",serif;
+
+    background:url("img/background/fondo.jpg") center center / cover no-repeat;
+
+    overflow:hidden;
+
+    height:100vh;
+
+}
+
+/*==================================================
+    OVERLAY
+==================================================*/
+
+#overlay{
+
+    position:fixed;
+    inset:0;
+
+    background:rgba(0,0,0,.35);
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.6s;
+
+    z-index:5;
+
+}
+
+#overlay.active{
+
+    opacity:1;
+
+}
+
+/*==================================================
+    MAIN
+==================================================*/
+
+main{
+
+    width:100%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+}
+
+/*==================================================
+    HOME
+==================================================*/
+
+#home{
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+
+    transition:.6s;
+
+}
+
+#home.hide{
+
+    opacity:0;
+
+    transform:translateY(25px);
+
+    pointer-events:none;
+
+}
+
+/*==================================================
+    TÍTULO
+==================================================*/
+
+h1{
+
+    font-family:"Great Vibes",cursive;
+
+    color:white;
+
+    font-size:82px;
+
+    font-weight:400;
+
+    text-shadow:
+        0 5px 15px rgba(0,0,0,.35);
+
+}
+
+
+
+/*==================================================
+    SOBRE
+==================================================*/
+
+#envelope{
+
+    position:relative;
+
+    width:280px;
+
+    transition:.35s;
+
+}
+
+#envelope:hover{
+
+    transform:translateY(-6px);
+
+}
+
+.envelope-img{
+
+    width:100%;
+
+    display:block;
+
+    filter:
+        drop-shadow(0 25px 30px rgba(0,0,0,.35));
+
+}
+
+/*==================================================
+    LACRE
+==================================================*/
+
+#seal{
+
+    position:absolute;
+
+    width:72px;
+
+    left:50%;
+
+    top:50%;
+
+    transform:translate(-50%,-50%);
+
+    cursor:pointer;
+
+    transition:.25s;
+
+}
+
+#seal:hover{
+
+    transform:
+        translate(-50%,-50%)
+        scale(1.08);
+
+}
+
+/*==================================================
+    TEXTO
+==================================================*/
+
+#home p{
+
+    margin-top:35px;
+
+    color:white;
+
+    font-size:28px;
+
+    letter-spacing:.5px;
+
+    text-shadow:
+        0 3px 10px rgba(0,0,0,.4);
+
+}
+
+/*==================================================
+    INVITACIÓN
+==================================================*/
+
+#invitation{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    opacity:0;
+
+    visibility:hidden;
+
+    transition:.55s;
+
+    z-index:20;
+
+}
+
+#invitation.show{
+
+    opacity:1;
+
+    visibility:visible;
+
+}
+/*==================================================
+    TARJETA
+==================================================*/
+
+.card{
+
+    position:relative;
+
+    width:min(820px,92vw);
+
+    max-height:92vh;
+
+    overflow:auto;
+
+    background:#f8f3ed;
+
+    border-radius:20px;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.35);
+
+}
+
+/* Scroll elegante */
+
+.card::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+.card::-webkit-scrollbar-thumb{
+
+    background:#c6b08b;
+
+    border-radius:50px;
+
+}
+
+.card::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/*==================================================
+    BOTÓN CERRAR
+==================================================*/
+
+#close{
+
+    position:absolute;
+
+    top:25px;
+
+    right:25px;
+
+    width:50px;
+
+    height:50px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#c79a58;
+
+    color:white;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+    z-index:100;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.18);
+
+    transition:.25s;
+
+}
+
+#close:hover{
+
+    background:#c8a46b;
+
+    color:white;
+
+    transform:rotate(90deg);
+
+}
+
+/*==================================================
+    PAPEL DE LA INVITACIÓN
+==================================================*/
+
+.invitation-paper{
+
+    width:min(680px,90%);
+
+    margin:40px auto;
+
+    background:url("img/invitation/carta.jpg")
+               center center / contain no-repeat;
+
+    aspect-ratio:210/297;
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:
+        145px   /* arriba */
+        70px    /* derecha */
+        70px    /* abajo */
+        70px;   /* izquierda */
+
+}
+.invitation-paper h2{
+
+    font-family:"Great Vibes",cursive;
+
+    font-size:68px;
+
+    color:#6b4d32;
+
+    font-weight:400;
+
+    line-height:1;
+
+    margin-bottom:60px;
+
+}
+.intro{
+
+    font-size:28px;
+
+    color:#5d4a39;
+
+    line-height:1.9;
+
+    max-width:470px;
+    margin-bottom:70px;
+
+}
+.details{
+
+    margin:55px 0;
+
+}
+
+.details p{
+
+    font-size:30px;
+
+    color:#6b4d32;
+
+    margin:18px 0;
+
+}
+.details i{
+
+    width:35px;
+
+    color:#b68a57;
+
+}
+.closing{
+
+    font-size:26px;
+
+    color:#5d4a39;
+
+    line-height:1.7;
+
+    max-width:520px;
+
+}
+
+/*==================================================
+    FORMULARIO
+==================================================*/
+
+.form{
+
+    padding:20px 50px 50px;
+
+}
+
+.form h2{
+
+    text-align:center;
+
+    color:#5b4534;
+
+    font-size:40px;
+
+    font-weight:600;
+
+    margin-bottom:35px;
+
+}
+
+/*==================================================
+    INPUT
+==================================================*/
+
+#name{
+
+    width:100%;
+
+    padding:16px 18px;
+
+    border:1px solid #d7c8b3;
+
+    border-radius:10px;
+
+    font-size:20px;
+
+    font-family:inherit;
+
+    background:white;
+
+    outline:none;
+
+    transition:.25s;
+
+    margin-bottom:30px;
+
+}
+
+#name:focus{
+
+    border-color:#b68a57;
+
+    box-shadow:
+        0 0 0 4px rgba(182,138,87,.15);
+
+}
+
+/*==================================================
+    RADIOS
+==================================================*/
+
+.form label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:24px;
+
+    margin-bottom:18px;
+
+    color:#4b3c31;
+
+    cursor:pointer;
+
+}
+
+.form input[type="radio"]{
+
+    width:20px;
+
+    height:20px;
+
+    accent-color:#b68a57;
+
+}
+/*==================================================
+    BOTÓN CONFIRMAR
+==================================================*/
+
+#confirm{
+
+    width:100%;
+
+    margin-top:30px;
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:16px;
+
+    background:#b68a57;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:22px;
+
+    cursor:pointer;
+
+    transition:.25s;
+
+    font-family:inherit;
+
+}
+
+#confirm img{
+
+    width:28px;
+
+}
+
+#confirm:hover{
+
+    background:#9b7548;
+
+    transform:translateY(-3px);
+
+}
+
+/*==================================================
+    MENSAJE
+==================================================*/
+
+#status{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#4f6d45;
+
+    font-size:22px;
+
+}
+
+/*==================================================
+    ANIMACIÓN
+==================================================*/
+
+@keyframes appear{
+
+    from{
+
+        opacity:0;
+
+        transform:scale(.92);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:scale(1);
+
+    }
+
+}
+
+/*==================================================
+    RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+    h1{
+
+        font-size:58px;
+
+    }
+
+    #envelope{
+
+        width:300px;
+
+    }
+
+    #home p{
+
+        font-size:22px;
+
+    }
+
+    
+
+    .form{
+
+        padding:30px 25px 35px;
+
+    }
+
+    .form h2{
+
+        font-size:32px;
+
+    }
+
+    .form label{
+
+        font-size:21px;
+
+    }
+
+    #confirm{
+
+        font-size:20px;
+
+    }
+    .invitation-paper{
+
+        padding:60px 35px;
+
+        min-height:620px;
+
+    }
+
+    .invitation-paper h2{
+
+        font-size:52px;
+
+    }
+
+    .intro{
+
+        font-size:22px;
+
+    }
+
+    .details p{
+
+        font-size:23px;
+
+    }
+
+    .closing{
+
+        font-size:20px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    h1{
+
+        font-size:46px;
+
+    }
+
+    #envelope{
+
+        width:240px;
+
+    }
+
+    #seal{
+
+        width:55px;
+
+    }
+
+}

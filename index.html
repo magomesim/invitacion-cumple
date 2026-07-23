@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Afternoon Tea</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<audio id="music" loop>
+
+<source src="audio/audio.mp3">
+
+</audio>
+
+<div id="overlay"></div>
+
+<main>
+
+    <section id="home">
+
+    <h1>Afternoon Tea</h1>
+
+    <div id="envelope">
+
+        <img
+        class="envelope-img"
+        src="img/envelope/envelope.png"
+        alt="Envelope">
+
+        <img
+        id="seal"
+        src="img/seal/seal.webp"
+        alt="Wax seal">
+
+    </div>
+
+    <p>
+
+    Haz clic en el sello para abrir
+
+    </p>
+
+    </section>
+
+    <section id="invitation">
+
+    <div class="card">
+
+        <button id="close">
+
+        &times;
+
+        </button>
+
+        <div class="invitation-paper">
+
+            <h2>Afternoon Tea</h2>
+
+            <p class="intro">
+                You are cordially invited to celebrate
+                my birthday with an afternoon of tea,
+                delicious treats and wonderful company.
+            </p>
+
+            <div class="details">
+
+                <p><i class="fa-regular fa-calendar"></i> Saturday, 15 August</p>
+
+                <p><i class="fa-regular fa-clock"></i> 17:00</p>
+
+                <p><i class="fa-solid fa-location-dot"></i> Logroño</p>
+
+            </div>
+
+            <p class="closing">
+                I would be delighted to celebrate this special day with you.
+            </p>
+
+        </div>
+
+        <div class="form">
+
+            <h2>
+
+            Confirmar asistencia
+
+            </h2>
+
+            <input
+            id="name"
+            type="text"
+            placeholder="Nombre y apellidos">
+
+            <label>
+
+            <input
+            type="radio"
+            name="attendance"
+            value="Sí">
+
+            Sí asistiré
+
+            </label>
+
+            <label>
+
+            <input
+            type="radio"
+            name="attendance"
+            value="No">
+
+            No podré asistir
+
+            </label>
+
+            <button id="confirm">
+
+            <img
+            src="img/icons/teapot.webp"
+            alt="">
+
+            <span>
+
+            Confirmar asistencia
+
+            </span>
+
+            </button>
+
+            <p id="status"></p>
+
+        </div>
+
+    </div>
+
+    </section>
+
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
