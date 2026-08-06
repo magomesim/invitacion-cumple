@@ -68,6 +68,9 @@ closeBtn.addEventListener("click", () => {
 
     overlay.classList.remove("active");
 
+    music.pause();
+    music.currentTime = 0;
+
     setTimeout(() => {
 
         home.classList.remove("hide");
